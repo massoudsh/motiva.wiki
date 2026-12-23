@@ -1,10 +1,11 @@
 # Index
 
 ## Overview
-- [[Overview]] — موجَک | Motiva؛ پروژه در مرحله پیش از کدنویسی، فعلاً فقط brand/landing/pitch/roadmap
+- [[Overview]] — موجَک | Motiva؛ برند، لندینگ، داشبورد عملیات و API محلی ناوگان، مسیر‌یابی و integration
 
-## Entities (2 صفحه)
+## Entities (3 صفحه)
 - [[Entity-Landing-Page]] — صفحه فرود استاتیک (`landing/index.html`)
+- [[Entity-Operations-Dashboard]] — داشبورد RTL، API محلی ناوگان و دموی مرورگری Go2/G1
 - [[Entity-Pitch-Deck]] — پیچ‌دک ۹ اسلایدی و خروجی PDF/PPTX (`pitch/`, `outputs/`)
 
 ## Concepts (2 صفحه)
